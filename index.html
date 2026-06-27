@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>文章 - steambird.cafe</title>
+    <meta name="description" content="steambird.cafe 的文章列表。">
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="assets/vendor/pico/pico.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-nav">
+        <a class="brand" href="index.html" aria-label="steambird.cafe 首页">
+          <img class="brand-logo" src="assets/images/parent-bg-raw-compress-200x200.png" alt="" width="38" height="30">
+          <span>steambird.cafe</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span class="sr-only">打开菜单</span>
+          <span></span><span></span>
+        </button>
+        <nav id="primary-menu" class="primary-menu" aria-label="主导航">
+          <a class="active" href="index.html">文章</a>
+          <a href="works.html">作品</a>
+          <a href="about.html">关于</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container page">
+      <!-- <section class="hero">
+        <p class="label">ARTICLES</p>
+        <h1>写一些关于构建、工具和长期维护的记录。</h1>
+        <p class="lead">纯静态博客，内容保持简单。文章列表按时间排列，点击标题进入详情。</p>
+      </section> -->
+
+      <section class="article-list" aria-label="文章列表">
+        <a class="article-item" href="articles/static-blog-notes.html">
+          <span>
+            <strong>用纯静态方式写一个够用的博客</strong>
+            <small>不引入后端、不绑定复杂框架，先把内容、阅读体验和部署路径做扎实。</small>
+          </span>
+          <time datetime="2026-06-27">2026-06-27</time>
+        </a>
+        <a class="article-item" href="articles/designing-with-restraint.html">
+          <span>
+            <strong>克制的技术博客界面</strong>
+            <small>黑白灰、细线、低饱和文字和少量结构化留白，让内容更接近工具文档。</small>
+          </span>
+          <time datetime="2026-06-25">2026-06-25</time>
+        </a>
+        <a class="article-item" href="articles/project-log.html">
+          <span>
+            <strong>把作品页当成持续更新的项目日志</strong>
+            <small>作品页不一定要像简历，也可以更像一个开源项目索引。</small>
+          </span>
+          <time datetime="2026-06-20">2026-06-20</time>
+        </a>
+      </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

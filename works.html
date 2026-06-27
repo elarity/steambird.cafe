@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>作品 - steambird.cafe</title>
+    <meta name="description" content="steambird.cafe 的开源作品。">
+    <link rel="icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="assets/vendor/pico/pico.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-nav">
+        <a class="brand" href="index.html" aria-label="steambird.cafe 首页">
+          <img class="brand-logo" src="assets/images/parent-bg-raw-compress-200x200.png" alt="" width="38" height="30">
+          <span>steambird.cafe</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span class="sr-only">打开菜单</span>
+          <span></span><span></span>
+        </button>
+        <nav id="primary-menu" class="primary-menu" aria-label="主导航">
+          <a href="index.html">文章</a>
+          <a class="active" href="works.html">作品</a>
+          <a href="about.html">关于</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container page">
+      <!-- <section class="hero">
+        <p class="label">WORKS</p>
+        <h1>一些正在维护的开源作品。</h1>
+        <p class="lead">卡片只保留项目名、描述和 star 数量。后续可以把这些内容替换成 GitHub API 或构建时生成的静态数据。</p>
+      </section> -->
+
+      <section class="work-section" aria-labelledby="open-source-title">
+        <h1 id="open-source-title" class="section-title">开源项目</h1>
+        <div class="works-grid" aria-label="开源项目列表">
+          <a class="work-card" href="https://github.com/steambird/steam-notes">
+            <div class="work-card-body">
+              <header>
+                <h2>steam-notes</h2>
+                <span class="work-meta">★ 128</span>
+              </header>
+              <p>面向个人知识库的极简 Markdown 笔记工具，专注快速记录和本地搜索。</p>
+            </div>
+          </a>
+          <a class="work-card" href="https://github.com/steambird/tiny-feed">
+            <div class="work-card-body">
+              <header>
+                <h2>tiny-feed</h2>
+                <span class="work-meta">★ 76</span>
+              </header>
+              <p>轻量 RSS 聚合器，支持离线缓存、关键词过滤和移动端阅读。</p>
+            </div>
+          </a>
+          <a class="work-card" href="https://github.com/steambird/deploy-pocket">
+            <div class="work-card-body">
+              <header>
+                <h2>deploy-pocket</h2>
+                <span class="work-meta">★ 43</span>
+              </header>
+              <p>把常用静态站点部署命令整理成可复用脚本，减少重复配置。</p>
+            </div>
+          </a>
+          <a class="work-card" href="https://github.com/steambird/ink-console">
+            <div class="work-card-body">
+              <header>
+                <h2>ink-console</h2>
+                <span class="work-meta">★ 214</span>
+              </header>
+              <p>为命令行工具准备的输出格式化组件，包含日志分组、状态行和颜色主题。</p>
+            </div>
+          </a>
+          <a class="work-card" href="https://github.com/steambird/schema-lite">
+            <div class="work-card-body">
+              <header>
+                <h2>schema-lite</h2>
+                <span class="work-meta">★ 59</span>
+              </header>
+              <p>小型 JSON 配置校验库，适合在无构建环境中直接使用。</p>
+            </div>
+          </a>
+          <a class="work-card" href="https://github.com/steambird/local-board">
+            <div class="work-card-body">
+              <header>
+                <h2>local-board</h2>
+                <span class="work-meta">★ 91</span>
+              </header>
+              <p>纯前端任务看板，数据保存在浏览器本地，适合个人项目跟踪。</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="work-section" aria-labelledby="closed-source-title">
+        <h1 id="closed-source-title" class="section-title">闭源软件</h1>
+        <div class="works-grid" aria-label="闭源软件列表">
+          <a class="work-card" href="works/atombox.html">
+            <div class="work-card-body">
+              <header>
+                <h2>AtomBox</h2>
+                <span class="work-meta">desktop</span>
+              </header>
+              <p>面向个人文件、对象存储和远程连接管理的桌面软件，强调清晰的信息组织和稳定的日常使用。</p>
+            </div>
+          </a>
+          <a class="work-card" href="works/craft-station.html">
+            <div class="work-card-body">
+              <header>
+                <h2>Craft Station</h2>
+                <span class="work-meta">private</span>
+              </header>
+              <p>用于整理个人项目、任务和构建过程的本地工作台，帮助把零散流程沉淀成可追踪记录。</p>
+            </div>
+          </a>
+          <a class="work-card" href="works/steambird-app.html">
+            <div class="work-card-body">
+              <header>
+                <h2>Steambird App</h2>
+                <span class="work-meta">web</span>
+              </header>
+              <p>围绕内容发布和作品展示设计的轻量 Web 应用，目前作为闭源实验项目持续迭代。</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

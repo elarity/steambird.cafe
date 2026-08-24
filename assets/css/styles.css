@@ -309,6 +309,30 @@ h1 {
   line-height: 1.9;
 }
 
+.text-link {
+  color: var(--oc-strong);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--oc-strong) 34%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.text-link:hover {
+  color: hsl(0 0% 0%);
+  text-decoration-color: currentColor;
+}
+
+.product-shot {
+  margin: 34px 0 0;
+}
+
+.product-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--oc-line);
+}
+
 .about-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(220px, 360px);
